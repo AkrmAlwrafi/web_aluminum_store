@@ -1,0 +1,133 @@
+body {
+  background: linear-gradient(153deg ,#06142e, #1b335b, #473e66, #3f173c, #982f3b ,#050201);
+  margin: 0;
+}
+
+.head {
+  position: sticky;
+  top: 0;
+  background-color: #473e66;
+  box-shadow: 0 2px 10px rgba(139, 57, 57, 0.893); 
+}
+
+h1 {
+  color: antiquewhite;
+  margin: auto;
+  text-align: center;
+}
+
+.head nav {
+  display: flex;
+  justify-content: center;
+}
+.head nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.head nav ul a {
+  text-decoration: none;
+  padding: 15px 20px;
+  color: #c5c5c5; 
+  font-weight: 500;
+  transition: 0.3s ease-in-out;
+}
+.head nav ul a:hover {
+  background-color: #06142e;
+  border-radius: 30px;
+}
+
+.b {
+  max-height: 400px;
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+}
+.b::-webkit-scrollbar {
+  width: 0;
+}
+.b .f img {
+  border-radius: 30px;
+  min-width: 210px;
+  height: 350px;
+  margin: 6px;
+}
+.b h3 {  
+  color: #b4b4b4;
+  font-size: large;
+}
+
+.cc {
+  font-size: larger;
+  padding: 20px;
+  text-align: center;
+  border-radius: 40px;
+  color: #8e7cf9;
+  background-color: #0000004f;
+  width: 90%;
+  min-height: 450px; /* بدل height */
+  margin: auto;
+  box-shadow: white 1px 1px 5px 1px;
+} 
+
+.fo {
+  font-size: large;
+  border-radius: 30px;
+  padding: 20px;
+  text-align: center;
+  background-color: rgba(240, 248, 255, 0.451);
+  box-shadow: white 1px 1px 5px 1px;
+}
+input {
+  color: aliceblue;
+  background-color: #06142e;
+  border-radius: 20px;
+}
+input:hover {
+  font-size: 19px;
+  color: #000000;
+  background-color: #fffffffc;
+}
+
+.end {
+  color: antiquewhite;
+  width: 100%;
+  min-height: 220px; /* بدل height */
+  background-image: linear-gradient(to top , rgb(0, 0, 0) 80% ,transparent);
+}
+.end ul {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  gap: 20px; 
+}
+.end li {
+  font-size: 18px;
+  color: #f5deb3;
+  display: flex;
+  align-items: center;
+}
+.end ul li a {
+  color: #ffffff;
+  text-decoration: none;
+}
+.end ul li a:hover {
+  color: #d45353;
+  font-size: 22px;
+}
+
+footer {
+  text-align: center;
+  font-family: "Lalezar", sans-serif;
+  font-weight: 400;
+}
+
+* {
+  font-family: "Mada", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
